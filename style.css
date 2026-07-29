@@ -854,3 +854,26 @@ body.intro-active { overflow: hidden; height: 100vh; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* ── Accessibility: skip-to-content link (hidden until keyboard-focused) ── */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100000;
+  padding: 12px 20px;
+  background: var(--navy);
+  color: var(--gold-light);
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: 0 0 var(--radius) 0;
+}
+.skip-link:focus {
+  left: 0;
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+/* Keep the <main> wrapper layout-neutral */
+main { display: block; }
