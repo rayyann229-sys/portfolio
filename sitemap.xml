@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://nadeemsulehri.vercel.app/</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://nadeemsulehri.vercel.app/assets/nadeem_photo_pro.jpg</image:loc>
+      <image:title>Nadeem Sulehri — CEO &amp; Founder, Sulehri Endeavours</image:title>
+      <image:caption>Nadeem Sulehri, Chief Warrant Officer (Retd.) of the Pakistan Air Force and educational consultant for PAF and Military Cadet College aspirants.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://nadeemsulehri.vercel.app/assets/og-image.jpg</image:loc>
+      <image:title>Sulehri Endeavours — Precision, Leadership, Excellence</image:title>
+    </image:image>
+  </url>
+</urlset>
